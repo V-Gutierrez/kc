@@ -50,7 +50,7 @@ kc doesn't add security macOS doesn't already have. It makes the secure path the
 
 ## How It Works
 
-kc is a Go wrapper around macOS `security` CLI. No custom cryptography. No network calls. No config files. Your secrets stay in Apple's encryption stack.
+kc is a Go wrapper around macOS `security` CLI. No custom cryptography. No network calls. Secrets never touch a file: kc keeps only metadata and settings under `~/.kc/`. Your secrets stay in Apple's encryption stack.
 
 ## Install
 
